@@ -4,4 +4,4 @@ Software Requirements and Design group project (Nile University of Nigeria).
 
 ## Team Members
 - Fortune – Group Lead
--   Victor
+-   Victor - code and repo watchman
