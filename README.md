@@ -7,4 +7,4 @@ Software Requirements and Design group project (Nile University of Nigeria).
 - victor - code and repo watchman
 - Matthew
 - Tobore - docs and presentation leader
-Nengi- Main project tracker and feedback leads  
+- Nengi- Main project tracker and feedback leads  
